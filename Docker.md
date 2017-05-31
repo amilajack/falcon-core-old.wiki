@@ -7,7 +7,7 @@ docker-machine create -d virtualbox falcon
 # 2. Start the vm
 docker-machine start falcon
 
-# 3. Tell docker to point to the compat-db vm
+# 3. Tell docker to point to the falcon vm
 eval $(docker-machine env falcon)
 
 # 4. Get the IP address of your docker machine
