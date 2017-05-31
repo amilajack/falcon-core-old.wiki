@@ -1,3 +1,4 @@
+```bash
 # 1. Setup a vm for docker
 # '-d' is short for driver. This command will create a vm with the name of
 # 'falcon' by using virtualbox
@@ -15,6 +16,7 @@ docker-machine ip falcon
 # 5. cd to the falcon-core directory
 cd falcon-core
 
-# 7. Initialize and run the project's containers
+# 6. Initialize and run the project's containers
 # `-d` tells docker-compose to run in the background
 docker-compose up -d
+```
